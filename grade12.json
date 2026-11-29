@@ -1,0 +1,64 @@
+{
+  "grade": 12,
+  "experiments": [
+    {
+      "id": "g12-refraction",
+      "title": "Refraction Through a Glass Block",
+      "titleAm": "በመስታወት ብሎክ ውስጥ የብርሃን መታጠፍ",
+      "topic": "Optics",
+      "topicAm": "ኦፕቲክስ",
+      "objectives": [
+        "Trace the path of a ray through a glass block.",
+        "Estimate refractive index using Snell's law."
+      ],
+      "objectivesAm": [
+        "የብርሃንን ጨረር በመስታወት ብሎክ ውስጥ መከታተል።",
+        "የSnell ሕግን በመጠቀም የመታጠፊያ መለኪያን መገመት።"
+      ],
+      "materials": [
+        "Rectangular glass block",
+        "Plain paper",
+        "Pencil",
+        "Ruler",
+        "Protractor",
+        "Optical pins or ray box"
+      ],
+      "materialsAm": [
+        "አራት ማዕዘን የመስታወት ብሎክ",
+        "ነጭ ወረቀት",
+        "እርሳስ",
+        "ሚዛን",
+        "ፕሮትራክተር",
+        "የኦፕቲክስ ፒኖች ወይም የጨረር ምንጭ"
+      ],
+      "theory": "Refraction is the change in direction of light as it passes between media because its speed changes.",
+      "theoryAm": "ብርሃን ከአንድ መካከለኛ ወደ ሌላ ሲገባ ፍጥነቱ በመቀየሩ አቅጣጫው መቀየር መታጠፍ ይባላል።",
+      "procedure": [
+        "Trace the outline of the glass block on paper.",
+        "Draw a normal at the point of incidence.",
+        "Direct a narrow ray toward the block and mark the ray path.",
+        "Measure angles from the normal, not from the surface.",
+        "Use Snell's law to estimate refractive index."
+      ],
+      "procedureAm": [
+        "የመስታወቱን ዙሪያ በወረቀት ላይ ይሳሉ።",
+        "ብርሃኑ በሚመታበት ነጥብ ቀጥ መስመር ይሳሉ።",
+        "ጠባብ የብርሃን ጨረር ወደ ብሎኩ ያቅኑና መንገዱን ያመልክቱ።",
+        "ማዕዘኖችን ከቀጥ መስመሩ ይለኩ።",
+        "የመታጠፊያ መለኪያን በSnell ሕግ ያስሉ።"
+      ],
+      "formula": "n₁ sin(i) = n₂ sin(r); for air to glass, n ≈ sin(i)/sin(r)",
+      "formulaAm": "n₁ sin(i) = n₂ sin(r)፤ ከአየር ወደ መስታወት n ≈ sin(i)/sin(r)",
+      "safety": "Handle glass carefully. Never look directly into a bright light source or laser.",
+      "safetyAm": "መስታወትን በጥንቃቄ ይያዙ። ወደ ብርሃን ምንጭ ወይም ሌዘር በቀጥታ አይመልከቱ።",
+      "questions": [
+        [
+          "From which line are angles measured?",
+          "From the normal.",
+          "ማዕዘኖች ከየትኛው መስመር ይለካሉ?",
+          "ከቀጥ መስመሩ ነው።"
+        ]
+      ]
+    }
+  ]
+}

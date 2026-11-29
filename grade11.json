@@ -1,0 +1,62 @@
+{
+  "grade": 11,
+  "experiments": [
+    {
+      "id": "g11-pendulum",
+      "title": "Simple Pendulum",
+      "titleAm": "ቀላል ፔንዱለም",
+      "topic": "Oscillations",
+      "topicAm": "መወዛወዝ",
+      "objectives": [
+        "Measure the period of a pendulum.",
+        "Investigate the effect of length on period."
+      ],
+      "objectivesAm": [
+        "የፔንዱለምን ዑደት ጊዜ መለካት።",
+        "የርዝመት በዑደት ጊዜ ላይ ያለውን ተጽዕኖ መመርመር።"
+      ],
+      "materials": [
+        "String",
+        "Small bob",
+        "Retort stand",
+        "Stopwatch",
+        "Metre rule"
+      ],
+      "materialsAm": [
+        "ገመድ",
+        "ትንሽ ክብደት",
+        "መደገፊያ",
+        "ሰዓት መቁጠሪያ",
+        "ሜትር ሚዛን"
+      ],
+      "theory": "For small oscillations, the period depends on pendulum length and gravitational acceleration.",
+      "theoryAm": "ለትንንሽ መወዛወዞች የፔንዱለም ዑደት ጊዜ በርዝመቱና በስበት ፍጥነት ላይ ይመረኮዛል።",
+      "procedure": [
+        "Measure length from pivot to the centre of the bob.",
+        "Displace the bob through a small angle and release gently.",
+        "Time 10 or 20 complete oscillations.",
+        "Divide total time by the number of oscillations to find T.",
+        "Repeat for different lengths."
+      ],
+      "procedureAm": [
+        "ከመወዛወዣ ነጥቡ እስከ ክብደቱ መሃል ያለውን ርዝመት ይለኩ።",
+        "ክብደቱን በትንሽ ማዕዘን አንቀሳቅሰው በቀስታ ይልቀቁ።",
+        "10 ወይም 20 ሙሉ መወዛወዞችን ጊዜ ይውሰዱ።",
+        "ጠቅላላ ጊዜውን በመወዛወዞች ብዛት አካፍለው T ያግኙ።",
+        "ለተለያዩ ርዝመቶች ይድገሙ።"
+      ],
+      "formula": "T = 2π√(L/g)",
+      "formulaAm": "T = 2π√(L/g)፤ L ርዝመት፣ g የስበት ፍጥነት ነው።",
+      "safety": "Secure the stand firmly and keep the swing area clear.",
+      "safetyAm": "መደገፊያውን በጥብቅ ያስቀምጡ፤ የሚወዛወዝበትን ቦታ ከእንቅፋት ነጻ ያድርጉ።",
+      "questions": [
+        [
+          "What happens to the period when length increases?",
+          "The period increases.",
+          "ርዝመት ሲጨምር ዑደት ጊዜው ምን ይሆናል?",
+          "ዑደት ጊዜው ይጨምራል።"
+        ]
+      ]
+    }
+  ]
+}

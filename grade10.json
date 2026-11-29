@@ -1,0 +1,60 @@
+{
+  "grade": 10,
+  "experiments": [
+    {
+      "id": "g10-ohms-law",
+      "title": "Verification of Ohm's Law",
+      "titleAm": "የኦም ሕግን ማረጋገጥ",
+      "topic": "Electricity",
+      "topicAm": "ኤሌክትሪክ",
+      "objectives": [
+        "Measure voltage and current in a simple circuit.",
+        "Test the relationship V = IR."
+      ],
+      "objectivesAm": [
+        "በቀላል ወረዳ ውስጥ ቮልቴጅንና ጅረትን መለካት።",
+        "V = IR የሚለውን ግንኙነት መፈተሽ።"
+      ],
+      "materials": [
+        "Low-voltage DC supply (teacher supervised)",
+        "Resistor",
+        "Ammeter",
+        "Voltmeter",
+        "Connecting wires"
+      ],
+      "materialsAm": [
+        "ዝቅተኛ ቮልቴጅ ያለው DC ምንጭ (በመምህር ቁጥጥር)",
+        "ሬዚስተር",
+        "አሚተር",
+        "ቮልቲሜትር",
+        "ማገናኛ ሽቦዎች"
+      ],
+      "theory": "For an ohmic conductor at constant physical conditions, current is directly proportional to potential difference.",
+      "theoryAm": "ለኦሚክ መሪ በቋሚ የአካል ሁኔታዎች ውስጥ ጅረት ከኤሌክትሪክ እምቅ ልዩነት ጋር ቀጥተኛ ተመጣጣኝ ነው።",
+      "procedure": [
+        "Build a circuit using only a teacher-approved low-voltage DC source.",
+        "Connect the ammeter in series and voltmeter in parallel across the resistor.",
+        "Record several voltage-current pairs without overheating the resistor.",
+        "Compare V/I values."
+      ],
+      "procedureAm": [
+        "በመምህር የተፈቀደ ዝቅተኛ ቮልቴጅ DC ምንጭ ብቻ በመጠቀም ወረዳውን ይገንቡ።",
+        "አሚተሩን በተከታታይ፣ ቮልቲሜትሩን በሬዚስተሩ ላይ በትይዩ ያገናኙ።",
+        "ሬዚስተሩ እንዳይሞቅ በመጠንቀቅ ብዙ የV-I ንባቦችን ይመዝግቡ።",
+        "የV/I ውጤቶችን ያነጻጽሩ።"
+      ],
+      "formula": "V = I R; R = V / I",
+      "formulaAm": "V = I R፤ R = V / I",
+      "safety": "Never connect this experiment to household mains electricity. Use only approved low-voltage equipment under teacher supervision.",
+      "safetyAm": "ይህን ሙከራ ከቤት የኤሌክትሪክ መስመር ጋር በፍጹም አታገናኙ። በመምህር ቁጥጥር የተፈቀደ ዝቅተኛ ቮልቴጅ መሣሪያ ብቻ ይጠቀሙ።",
+      "questions": [
+        [
+          "State Ohm's law.",
+          "At constant conditions, V is proportional to I.",
+          "የኦም ሕግን ግለጹ።",
+          "በቋሚ ሁኔታ V ከ I ጋር ተመጣጣኝ ነው።"
+        ]
+      ]
+    }
+  ]
+}

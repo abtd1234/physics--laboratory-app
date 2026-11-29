@@ -1,0 +1,109 @@
+{
+  "grade": 9,
+  "experiments": [
+    {
+      "id": "g9-measure-length",
+      "title": "Measurement of Length",
+      "titleAm": "የርዝመት መለካት",
+      "topic": "Measurement",
+      "topicAm": "መለኪያ",
+      "objectives": [
+        "Use a ruler and measuring tape correctly.",
+        "Record measurements with units."
+      ],
+      "objectivesAm": [
+        "ሚዛንና የመለኪያ ቴፕ በትክክል መጠቀም።",
+        "መለኪያዎችን ከመለኪያ አሃዶች ጋር መመዝገብ።"
+      ],
+      "materials": [
+        "Ruler",
+        "Measuring tape",
+        "Rectangular object"
+      ],
+      "materialsAm": [
+        "ሚዛን",
+        "የመለኪያ ቴፕ",
+        "አራት ማዕዘን ነገር"
+      ],
+      "theory": "Length is the distance between two points. The SI base unit of length is the metre (m).",
+      "theoryAm": "ርዝመት በሁለት ነጥቦች መካከል ያለው ርቀት ነው። የSI መሠረታዊ አሃዱ ሜትር (m) ነው።",
+      "procedure": [
+        "Place the ruler parallel to the object.",
+        "Align the zero mark with one end.",
+        "Read the scale at the other end, keeping your eye vertically above it.",
+        "Repeat and compare readings."
+      ],
+      "procedureAm": [
+        "ሚዛኑን ከነገሩ ጋር ትይዩ አድርጉ።",
+        "የዜሮ ምልክቱን ከአንዱ ጫፍ አስተካክሉ።",
+        "ዓይንዎን በቀጥታ ከመለኪያው በላይ አድርገው ያንብቡ።",
+        "መለኪያውን ደግመው ይለኩና ያነጻጽሩ።"
+      ],
+      "formula": "Length = final scale reading − initial scale reading",
+      "formulaAm": "ርዝመት = የመጨረሻ ንባብ − የመጀመሪያ ንባብ",
+      "safety": "Handle rulers and glass measuring tools carefully. Do not use damaged tools.",
+      "safetyAm": "የመለኪያ መሣሪያዎችን በጥንቃቄ ይያዙ። የተሰበሩ መሣሪያዎችን አይጠቀሙ።",
+      "questions": [
+        [
+          "What is the SI unit of length?",
+          "Metre (m).",
+          "የርዝመት የSI አሃድ ምንድን ነው?",
+          "ሜትር (m) ነው።"
+        ]
+      ]
+    },
+    {
+      "id": "g9-density",
+      "title": "Determining Density",
+      "titleAm": "ጥግግትን መወሰን",
+      "topic": "Matter",
+      "topicAm": "ቁስ",
+      "objectives": [
+        "Measure mass and volume.",
+        "Calculate density using ρ = m/V."
+      ],
+      "objectivesAm": [
+        "ክብደትንና ይዘትን መለካት።",
+        "ρ = m/V በመጠቀም ጥግግትን ማስላት።"
+      ],
+      "materials": [
+        "Balance",
+        "Measuring cylinder",
+        "Water",
+        "Regular solid object"
+      ],
+      "materialsAm": [
+        "ሚዛን",
+        "የመለኪያ ሲሊንደር",
+        "ውሃ",
+        "መደበኛ ቅርጽ ያለው ጠጣር ነገር"
+      ],
+      "theory": "Density is mass per unit volume. For an irregular object, volume can be found by water displacement when appropriate.",
+      "theoryAm": "ጥግግት በአንድ የይዘት አሃድ ውስጥ ያለ ክብደት ነው። ለመደበኛ ያልሆነ ነገር ይዘት በውሃ መፈናቀል ሊለካ ይችላል።",
+      "procedure": [
+        "Measure the object's mass using a balance.",
+        "Measure its volume directly or by displacement.",
+        "Convert units consistently.",
+        "Calculate density and state the unit."
+      ],
+      "procedureAm": [
+        "የነገሩን ክብደት በሚዛን ይለኩ።",
+        "ይዘቱን በቀጥታ ወይም በውሃ መፈናቀል ይለኩ።",
+        "አሃዶችን በተመሳሳይ ሥርዓት ያድርጉ።",
+        "ጥግግቱን ከአሃዱ ጋር ያስሉ።"
+      ],
+      "formula": "ρ = m / V",
+      "formulaAm": "ρ = m / V (ጥግግት = ክብደት ÷ ይዘት)",
+      "safety": "Clean spilled water immediately. Keep electrical balances away from water.",
+      "safetyAm": "የፈሰሰ ውሃን ወዲያውኑ ያጽዱ። ኤሌክትሪክ ሚዛንን ከውሃ ያርቁ።",
+      "questions": [
+        [
+          "Write the SI unit of density.",
+          "kg/m³.",
+          "የጥግግት የSI አሃድ ምንድን ነው?",
+          "kg/m³ ነው።"
+        ]
+      ]
+    }
+  ]
+}
