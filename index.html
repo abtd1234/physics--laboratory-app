@@ -277,7 +277,6 @@ const k = F / x;
 </script>
 <section id="formula">
 <h2>Physics Formula | የፊዚክስ ፎርሙላ</h2>
-
 <label>Select Grade / ክፍል ምረጥ</label>
 <select id="formulaGrade">
 <option value="9">Grade 9</option>
@@ -285,79 +284,73 @@ const k = F / x;
 <option value="11">Grade 11</option>
 <option value="12">Grade 12</option>
 </select>
-
 <h3>Motion / እንቅስቃሴ</h3>
 <p>Speed = Distance / Time</p>
 <p>Velocity = Displacement / Time</p>
 <p>Acceleration = Change in Velocity / Time</p>
-
 <h3>Force / ኃይል</h3>
 <p>Force = Mass × Acceleration</p>
-
 <h3>Work, Energy and Power</h3>
 <p>Work = Force × Distance</p>
 <p>Power = Work / Time</p>
 <p>Kinetic Energy = ½ × Mass × Velocity²</p>
-
 <h3>Density / ጥግግት</h3>
 <p>Density = Mass / Volume</p>
-
 <h3>Calculator / ካልኩሌተር</h3>
 <input type="number" id="mass" placeholder="Mass (kg)">
 <input type="number" id="acceleration" placeholder="Acceleration (m/s²)">
 <button onclick="calculateForce()">Calculate Force</button>
 <p id="forceResult"></p>
 </section>
-
 <script>
-function calculateForce(){
-let m = Number(document.getElementById("mass").value);
+function calculateForce(){let m = Number(document.getElementById("mass").value);
 let a = Number(document.getElementById("acceleration").value);
 document.getElementById("forceResult").innerText =
-"Force = " + (m*a) + " N";
+"Force = " 
++ (m*a) + " N";
 }
 </script> 
  <section id="physics-calculators">
 <h2>Physics Calculators | የፊዚክስ ካልኩሌተሮች</h2>
-
 <h3>1. Speed Calculator</h3>
 <input type="number" id="distance" placeholder="Distance (m)">
 <input type="number" id="timeSpeed" placeholder="Time (s)">
 <button onclick="showSpeed()">Calculate Speed</button>
 <p id="speedResult"></p>
-
 <h3>2. Acceleration Calculator</h3>
 <input type="number" id="initialV" placeholder="Initial velocity">
 <input type="number" id="finalV" placeholder="Final velocity">
 <input type="number" id="timeAcc" placeholder="Time (s)">
 <button onclick="showAcceleration()">Calculate Acceleration</button>
 <p id="accResult"></p>
-
 <h3>3. Work Calculator</h3>
 <input type="number" id="workForce" placeholder="Force (N)">
 <input type="number" id="workDistance" placeholder="Distance (m)">
 <button onclick="showWork()">Calculate Work</button>
 <p id="workResult"></p>
-
 <h3>4. Power Calculator</h3>
 <input type="number" id="powerWork" placeholder="Work (J)">
 <input type="number" id="powerTime" placeholder="Time (s)">
 <button onclick="showPower()">Calculate Power</button>
 <p id="powerResult"></p>
-
 <h3>5. Density Calculator</h3>
 <input type="number" id="densityMass" placeholder="Mass (kg)">
 <input type="number" id="volume" placeholder="Volume (m³)">
-<button onclick="showDensity()">Calculate Density</button>
-<p id="densityResult"></p>
-
+<button onclick="
+function showDensity(){
+ const m = parseFloat(document.getElementById("densityMass").value);
+ const v = parseFloat(document.getElementById("volume").value);
+ const result = document.getElementById("densityResult");
+ if(isNaN(m) || isNaN(v) || m < 0 || v <= 0){
+   result.innerText = "Enter valid Mass and Volume";
+   return;
+ }
 <h3>6. Kinetic Energy Calculator</h3>
 <input type="number" id="energyMass" placeholder="Mass (kg)">
 <input type="number" id="velocity" placeholder="Velocity (m/s)">
 <button onclick="showEnergy()">Calculate Energy</button>
 <p id="energyResult"></p>
 </section>
-
 <script>
 function showSpeed(){
 let d=Number(document.getElementById("distance").value);
@@ -365,7 +358,6 @@ let t=Number(document.getElementById("timeSpeed").value);
 document.getElementById("speedResult").innerText =
 t>0 && d>=0 ? "Speed = "+(d/t)+" m/s" : "Enter valid values";
 }
-
 function showAcceleration(){
 let u=Number(document.getElementById("initialV").value);
 let v=Number(document.getElementById("finalV").value);
@@ -373,28 +365,24 @@ let t=Number(document.getElementById("timeAcc").value);
 document.getElementById("accResult").innerText =
 t>0 ? "Acceleration = "+((v-u)/t)+" m/s²" : "Enter valid time";
 }
-
 function showWork(){
 let f=Number(document.getElementById("workForce").value);
 let d=Number(document.getElementById("workDistance").value);
 document.getElementById("workResult").innerText =
 f>=0 && d>=0 ? "Work = "+(f*d)+" J" : "Enter valid values";
 }
-
 function showPower(){
 let w=Number(document.getElementById("powerWork").value);
 let t=Number(document.getElementById("powerTime").value);
 document.getElementById("powerResult").innerText =
 t>0 && w>=0 ? "Power = "+(w/t)+" W" : "Enter valid values";
 }
-
 function showDensity(){
 let m=Number(document.getElementById("densityMass").value);
 let v=Number(document.getElementById("volume").value);
 document.getElementById("densityResult").innerText =
 m>=0 && v>0 ? "Density = "+(m/v)+" kg/m³" : "Enter valid values";
 }
-
 function showEnergy(){
 let m=Number(document.getElementById("energyMass").value);
 let v=Number(document.getElementById("velocity").value);
