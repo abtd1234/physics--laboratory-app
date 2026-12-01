@@ -275,6 +275,48 @@ const k = F / x;
     'Spring Constant = ' + k.toFixed(3) + ' N/m';
 }
 </script>
+<section id="formula">
+<h2>Physics Formula | የፊዚክስ ፎርሙላ</h2>
+
+<label>Select Grade / ክፍል ምረጥ</label>
+<select id="formulaGrade">
+<option value="9">Grade 9</option>
+<option value="10">Grade 10</option>
+<option value="11">Grade 11</option>
+<option value="12">Grade 12</option>
+</select>
+
+<h3>Motion / እንቅስቃሴ</h3>
+<p>Speed = Distance / Time</p>
+<p>Velocity = Displacement / Time</p>
+<p>Acceleration = Change in Velocity / Time</p>
+
+<h3>Force / ኃይል</h3>
+<p>Force = Mass × Acceleration</p>
+
+<h3>Work, Energy and Power</h3>
+<p>Work = Force × Distance</p>
+<p>Power = Work / Time</p>
+<p>Kinetic Energy = ½ × Mass × Velocity²</p>
+
+<h3>Density / ጥግግት</h3>
+<p>Density = Mass / Volume</p>
+
+<h3>Calculator / ካልኩሌተር</h3>
+<input type="number" id="mass" placeholder="Mass (kg)">
+<input type="number" id="acceleration" placeholder="Acceleration (m/s²)">
+<button onclick="calculateForce()">Calculate Force</button>
+<p id="forceResult"></p>
+</section>
+
+<script>
+function calculateForce(){
+let m = Number(document.getElementById("mass").value);
+let a = Number(document.getElementById("acceleration").value);
+document.getElementById("forceResult").innerText =
+"Force = " + (m*a) + " N";
+}
+</script>  
 </body>
 </html>
 
