@@ -4,30 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Physics Laboratory App</title>
-
 <style>
 * {
   box-sizing: border-box;
 }
-
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   background: #f1f5f9;
   color: #172554;
 }
-
 header {
   background: #123b70;
   color: white;
   padding: 25px 15px;
   text-align: center;
 }
-
 header h1 {
   margin: 0 0 8px;
 }
-
 nav {
   background: #092b52;
   padding: 12px;
@@ -36,7 +31,6 @@ nav {
   flex-wrap: wrap;
   gap: 10px;
 }
-
 nav button {
   background: #2563eb;
   color: white;
@@ -45,21 +39,17 @@ nav button {
   border-radius: 7px;
   cursor: pointer;
 }
-
 main {
   max-width: 950px;
   margin: auto;
   padding: 18px;
 }
-
 .section {
   display: none;
 }
-
 .section.active {
   display: block;
 }
-
 .card {
   background: white;
   padding: 20px;
@@ -67,11 +57,9 @@ main {
   border-radius: 12px;
   box-shadow: 0 3px 12px #00000012;
 }
-
 h2 {
   color: #123b70;
 }
-
 input {
   display: block;
   width: 100%;
@@ -81,7 +69,6 @@ input {
   border-radius: 7px;
   font-size: 16px;
 }
-
 .action {
   background: #1672d4;
   color: white;
@@ -91,7 +78,6 @@ input {
   cursor: pointer;
   font-size: 15px;
 }
-
 .result {
   background: #e0f2fe;
   padding: 13px;
@@ -100,7 +86,6 @@ input {
   font-weight: bold;
   overflow-wrap: anywhere;
 }
-
 footer {
   text-align: center;
   padding: 25px;
@@ -108,27 +93,21 @@ footer {
   color: white;
   margin-top: 30px;
 }
-
 </style>
 </head>
-
 <body>
-
 <header>
   <h1>⚛ Physics Laboratory</h1>
   <p>Learn Physics Through Experiments</p>
   <p>Interactive Physics Learning App</p>
 </header>
-
 <nav>
   <button onclick="showSection('home')">Home</button>
   <button onclick="showSection('experiments')">Experiments</button>
   <button onclick="showSection('calculators')">Calculators</button>
   <button onclick="showSection('about')">About</button>
 </nav>
-
 <main>
-
 <section id="home" class="section active">
   <div class="card">
     <h2>Welcome to Physics Laboratory</h2>
@@ -147,96 +126,68 @@ footer {
     </ul>
   </div>
 </section>
-
 <section id="experiments" class="section">
   <h2>Physics Experiments</h2>
-
-  <div class="card">
+ <div class="card">
     <h3>1. Ohm's Law Experiment</h3>
     <p>Formula: V = IR</p>
     <p>Study the relationship between voltage,
     current and resistance.</p>
   </div>
-
   <div class="card">
     <h3>2. Simple Pendulum Experiment</h3>
     <p>Formula: T = 2π√(L/g)</p>
     <p>Study oscillation and calculate gravitational acceleration.</p>
   </div>
-
   <div class="card">
     <h3>3. Density Experiment</h3>
     <p>Formula: Density = Mass / Volume</p>
     <p>Determine the density of different materials.</p>
   </div>
-
-  <div class="card">
+ <div class="card">
     <h3>4. Hooke's Law Experiment</h3>
     <p>Formula: F = kx</p>
     <p>Study the relationship between force and extension.</p>
   </div>
 </section>
-
 <section id="calculators" class="section">
-
 <h2>Physics Calculators</h2>
-
 <div class="card">
   <h3>1. Ohm's Law Calculator</h3>
   <p>Enter voltage and current.</p>
-
-  <label>Voltage (V)</label>
+<label>Voltage (V)</label>
   <input type="number" id="voltage" placeholder="Enter voltage">
-
-  <label>Current (A)</label>
+ <label>Current (A)</label>
   <input type="number" id="current" placeholder="Enter current">
-
-  <button class="action" onclick="calculateOhm()">Calculate Resistance</button>
-
-  <div id="ohmResult" class="result">Result will appear here.</div>
+<button class="action" onclick="calculateOhm()">Calculate Resistance</button>
+ <div id="ohmResult" class="result">Result will appear here.</div>
 </div>
-
 <div class="card">
   <h3>2. Simple Pendulum Calculator</h3>
-
   <label>Length (m)</label>
   <input type="number" id="length" placeholder="Enter length">
-
-  <button class="action" onclick="calculatePendulum()">Calculate Period</button>
-
-  <div id="pendulumResult" class="result">Result will appear here.</div>
+<button class="action" onclick="calculatePendulum()">Calculate Period</button>
+<div id="pendulumResult" class="result">Result will appear here.</div>
 </div>
-
 <div class="card">
   <h3>3. Density Calculator</h3>
-
-  <label>Mass (kg)</label>
+ <label>Mass (kg)</label>
   <input type="number" id="mass" placeholder="Enter mass">
-
-  <label>Volume (m³)</label>
+<label>Volume (m³)</label>
   <input type="number" id="volume" placeholder="Enter volume">
-
-  <button class="action" onclick="calculateDensity()">Calculate Density</button>
-
-  <div id="densityResult" class="result">Result will appear here.</div>
+<button class="action" onclick="calculateDensity()">Calculate Density</button>
+<div id="densityResult" class="result">Result will appear here.</div>
 </div>
-
 <div class="card">
   <h3>4. Hooke's Law Calculator</h3>
-
-  <label>Force (N)</label>
+<label>Force (N)</label>
   <input type="number" id="force" placeholder="Enter force">
-
-  <label>Extension (m)</label>
+<label>Extension (m)</label>
   <input type="number" id="extension" placeholder="Enter extension">
-
-  <button class="action" onclick="calculateHooke()">Calculate Spring Constant</button>
-
-  <div id="hookeResult" class="result">Result will appear here.</div>
+<button class="action" onclick="calculateHooke()">Calculate Spring Constant</button>
+ <div id="hookeResult" class="result">Result will appear here.</div>
 </div>
-
 </section>
-
 <section id="about" class="section">
   <div class="card">
     <h2>About This Application</h2>
@@ -249,35 +200,26 @@ footer {
     <p>Version 1.0</p>
   </div>
 </section>
-
 </main>
-
 <footer>
   <p>Physics Laboratory App</p>
   <p>Learning Physics Through Practice</p>
 </footer>
-
 <script>
-
 function showSection(id) {
   document.querySelectorAll('.section').forEach(section => {
     section.classList.remove('active');
   });
-
-  document.getElementById(id).classList.add('active');
-
-  window.scrollTo(0, 0);
+document.getElementById(id).classList.add('active');
+window.scrollTo(0, 0);
 }
-
 function getNumber(id) {
   return Number(document.getElementById(id).value);
 }
-
 function calculateOhm() {
   const V = getNumber('voltage');
   const I = getNumber('current');
-
-  if (!Number.isFinite(V) || !Number.isFinite(I) ||
+if (!Number.isFinite(V) || !Number.isFinite(I) ||
       document.getElementById('voltage').value === '' ||
       document.getElementById('current').value === '' ||
       V < 0 || I <= 0) {
@@ -285,35 +227,27 @@ function calculateOhm() {
       'Please enter valid voltage and positive current.';
     return;
   }
-
-  const R = V / I;
-
-  document.getElementById('ohmResult').textContent =
+const R = V / I;
+ document.getElementById('ohmResult').textContent =
     'Resistance = ' + R.toFixed(3) + ' Ω';
 }
-
 function calculatePendulum() {
   const L = getNumber('length');
-
-  if (!Number.isFinite(L) ||
+if (!Number.isFinite(L) ||
       document.getElementById('length').value === '' || L <= 0) {
     document.getElementById('pendulumResult').textContent =
       'Please enter a positive length.';
     return;
   }
-
-  const g = 9.81;
+ const g = 9.81;
   const T = 2 * Math.PI * Math.sqrt(L / g);
-
-  document.getElementById('pendulumResult').textContent =
+document.getElementById('pendulumResult').textContent =
     'Time Period = ' + T.toFixed(3) + ' seconds';
 }
-
 function calculateDensity() {
   const m = getNumber('mass');
   const v = getNumber('volume');
-
-  if (!Number.isFinite(m) || !Number.isFinite(v) ||
+if (!Number.isFinite(m) || !Number.isFinite(v) ||
       document.getElementById('mass').value === '' ||
       document.getElementById('volume').value === '' ||
       m < 0 || v <= 0) {
@@ -321,18 +255,14 @@ function calculateDensity() {
       'Please enter valid mass and positive volume.';
     return;
   }
-
-  const density = m / v;
-
-  document.getElementById('densityResult').textContent =
+ const density = m / v;
+document.getElementById('densityResult').textContent =
     'Density = ' + density.toFixed(3) + ' kg/m³';
 }
-
 function calculateHooke() {
   const F = getNumber('force');
   const x = getNumber('extension');
-
-  if (!Number.isFinite(F) || !Number.isFinite(x) ||
+if (!Number.isFinite(F) || !Number.isFinite(x) ||
       document.getElementById('force').value === '' ||
       document.getElementById('extension').value === '' ||
       F < 0 || x <= 0) {
@@ -340,15 +270,11 @@ function calculateHooke() {
       'Please enter valid force and positive extension.';
     return;
   }
-
-  const k = F / x;
-
-  document.getElementById('hookeResult').textContent =
+const k = F / x;
+ document.getElementById('hookeResult').textContent =
     'Spring Constant = ' + k.toFixed(3) + ' N/m';
 }
-
 </script>
-
 </body>
 </html>
 
