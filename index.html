@@ -316,7 +316,92 @@ let a = Number(document.getElementById("acceleration").value);
 document.getElementById("forceResult").innerText =
 "Force = " + (m*a) + " N";
 }
-</script>  
+</script> 
+ <section id="physics-calculators">
+<h2>Physics Calculators | የፊዚክስ ካልኩሌተሮች</h2>
+
+<h3>1. Speed Calculator</h3>
+<input type="number" id="distance" placeholder="Distance (m)">
+<input type="number" id="timeSpeed" placeholder="Time (s)">
+<button onclick="showSpeed()">Calculate Speed</button>
+<p id="speedResult"></p>
+
+<h3>2. Acceleration Calculator</h3>
+<input type="number" id="initialV" placeholder="Initial velocity">
+<input type="number" id="finalV" placeholder="Final velocity">
+<input type="number" id="timeAcc" placeholder="Time (s)">
+<button onclick="showAcceleration()">Calculate Acceleration</button>
+<p id="accResult"></p>
+
+<h3>3. Work Calculator</h3>
+<input type="number" id="workForce" placeholder="Force (N)">
+<input type="number" id="workDistance" placeholder="Distance (m)">
+<button onclick="showWork()">Calculate Work</button>
+<p id="workResult"></p>
+
+<h3>4. Power Calculator</h3>
+<input type="number" id="powerWork" placeholder="Work (J)">
+<input type="number" id="powerTime" placeholder="Time (s)">
+<button onclick="showPower()">Calculate Power</button>
+<p id="powerResult"></p>
+
+<h3>5. Density Calculator</h3>
+<input type="number" id="densityMass" placeholder="Mass (kg)">
+<input type="number" id="volume" placeholder="Volume (m³)">
+<button onclick="showDensity()">Calculate Density</button>
+<p id="densityResult"></p>
+
+<h3>6. Kinetic Energy Calculator</h3>
+<input type="number" id="energyMass" placeholder="Mass (kg)">
+<input type="number" id="velocity" placeholder="Velocity (m/s)">
+<button onclick="showEnergy()">Calculate Energy</button>
+<p id="energyResult"></p>
+</section>
+
+<script>
+function showSpeed(){
+let d=Number(document.getElementById("distance").value);
+let t=Number(document.getElementById("timeSpeed").value);
+document.getElementById("speedResult").innerText =
+t>0 && d>=0 ? "Speed = "+(d/t)+" m/s" : "Enter valid values";
+}
+
+function showAcceleration(){
+let u=Number(document.getElementById("initialV").value);
+let v=Number(document.getElementById("finalV").value);
+let t=Number(document.getElementById("timeAcc").value);
+document.getElementById("accResult").innerText =
+t>0 ? "Acceleration = "+((v-u)/t)+" m/s²" : "Enter valid time";
+}
+
+function showWork(){
+let f=Number(document.getElementById("workForce").value);
+let d=Number(document.getElementById("workDistance").value);
+document.getElementById("workResult").innerText =
+f>=0 && d>=0 ? "Work = "+(f*d)+" J" : "Enter valid values";
+}
+
+function showPower(){
+let w=Number(document.getElementById("powerWork").value);
+let t=Number(document.getElementById("powerTime").value);
+document.getElementById("powerResult").innerText =
+t>0 && w>=0 ? "Power = "+(w/t)+" W" : "Enter valid values";
+}
+
+function showDensity(){
+let m=Number(document.getElementById("densityMass").value);
+let v=Number(document.getElementById("volume").value);
+document.getElementById("densityResult").innerText =
+m>=0 && v>0 ? "Density = "+(m/v)+" kg/m³" : "Enter valid values";
+}
+
+function showEnergy(){
+let m=Number(document.getElementById("energyMass").value);
+let v=Number(document.getElementById("velocity").value);
+document.getElementById("energyResult").innerText =
+m>=0 ? "Kinetic Energy = "+(0.5*m*v*v)+" J" : "Enter valid values";
+}
+</script> 
 </body>
 </html>
 
