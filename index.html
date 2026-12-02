@@ -423,5 +423,12 @@ function changeLanguage() {
       currentLanguage !== "en"
     );
   }); 
+document.querySelectorAll(".am").forEach(el => {
+    el.classList.toggle(
+      "hidden",
+      currentLanguage !== "am"
+    );
+  });
+} 
  </body>
   </html>
