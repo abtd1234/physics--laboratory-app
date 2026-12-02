@@ -413,15 +413,20 @@ m>=0 ? "Kinetic Energy = "+(0.5*m*v*v)+" J" : "Enter valid values";
 </script> 
 <script>
 let currentLanguage = "en";
-
 function changeLanguage() {
   currentLanguage =
     currentLanguage === "en" ? "am" : "en";
-
   document.querySelectorAll(".en").forEach(el => {
     el.classList.toggle(
       "hidden",
-      currentLanguage !== "en"
+ document.querySelectorAll(".am").forEach(el => {
+  el.classList.toggle(
+    "hidden",
+    currentLanguage !== "am"
+  );
+});
+    currentLanguage !== "en"
+      
     );
   });   
 </body>
